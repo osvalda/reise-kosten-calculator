@@ -36,25 +36,25 @@ interface Hero45Props extends HeroFeatureSliderProps {}
 type Props = Partial<Hero45Props>;
 
 const defaultProps: Hero45Props = {
-  badge: "Platform",
-  heading: "AnlagePro helps you manage your travel expenses efficiently.",
+  badge: "Application",
+  heading: "AnlagePro helps you manage your business travel data efficiently.",
   features: [
     {
-      title: "Composable patterns",
+      title: "Statistical insights",
       description:
-        "Ship faster with structured sections and consistent spacing.",
+        "Get a comprehensive view of your travel data with detailed reports and analytics.",
       icon: Braces,
     },
     {
-      title: "Design tokens",
+      title: "Automatic trip analysis",
       description:
-        "Theme and scale colors, type, and radii from a single coherent system.",
+        "Dynamically analyze your travel data and get insights.",
       icon: Cpu,
     },
     {
-      title: "Accessible defaults",
+      title: "Multiple export formats",
       description:
-        "Keyboard and screen-reader friendly building blocks out of the box.",
+        "Export your data in various formats for easy sharing and reporting.",
       icon: Keyboard,
     },
   ],

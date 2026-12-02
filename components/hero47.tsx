@@ -25,8 +25,8 @@ interface Hero47Props {
 
 const Hero47 = ({
   heading = "AnlagePro",
-  subheading = " travel cost collector and calculator app",
-  description = "Conviniently collect and calculate your travel expenses with AnlagePro, the ultimate travel cost management app.",
+  subheading = " travel cost collector and calculator",
+  description = "Conviniently collect and calculate your travel data with AnlagePro, the ultimate business travel cost management tool.",
   buttons = {
     primary: {
       text: "Get Started",
