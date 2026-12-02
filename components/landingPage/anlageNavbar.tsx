@@ -60,9 +60,9 @@ interface AnlageNavbarProps {
 const AnlageNavbar = ({
   logo = {
     url: "https://www.anlage.pro/",
-    src: "https://cdn.iconscout.com/icon/premium/png-256-thumb/white-star-icon-svg-download-png-2447242.png",
+    src: "",
     alt: "logo",
-    title: "Anlage.Pro",
+    title: "AnlagePro",
   },
   menu = [
     { title: "Home", url: "#" },
@@ -150,11 +150,9 @@ const AnlageNavbar = ({
           <div className="flex items-center gap-6">
             {/* Logo */}
             <a href={logo.url} className="flex items-center gap-2">
-              <img
-                src={logo.src}
-                className="max-h-8 dark:invert"
-                alt={logo.alt}
-              />
+              <div className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground">
+                aP
+              </div>
               <span className="text-lg font-semibold tracking-tighter">
                 {logo.title}
               </span>

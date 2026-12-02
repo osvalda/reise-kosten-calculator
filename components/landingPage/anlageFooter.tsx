@@ -8,6 +8,7 @@ import {
 import { cn } from "cn";
 import {
   Logo,
+  LogoBrandDownload,
   LogoImageDesktop,
   LogoImageMobile,
 } from "@/components/logo";
@@ -113,13 +114,13 @@ const AnlageFooter = (props: Props) => {
           <div className="grid grid-cols-2 gap-8 lg:grid-cols-6">
             <div className="col-span-2 mb-8 lg:mb-0">
               <div className="flex items-center lg:justify-start">
-                <a href={logo?.url}>
-                  <img
-                    src={logo?.src}
-                    alt={logo?.alt}
-                    title={logo?.title}
-                    className="h-7 dark:invert"
-                  />
+                <a href={logo?.url} className="flex items-center lg:justify-start">
+                  <div className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground">
+                    aP
+                  </div>
+                  <span className="px-2 text-lg font-semibold tracking-tighter text-primary-foreground">
+                    AnlagePro
+                  </span>
                 </a>
               </div>
               <p className="mt-4 text-sm font-medium text-muted-foreground">
