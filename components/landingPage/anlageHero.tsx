@@ -32,10 +32,10 @@ interface HeroFeatureSliderProps {
 }
 
 // eslint-disable-next-line @typescript-eslint/no-empty-object-type
-interface Hero45Props extends HeroFeatureSliderProps {}
-type Props = Partial<Hero45Props>;
+interface AnlageHeroProps extends HeroFeatureSliderProps {}
+type Props = Partial<AnlageHeroProps>;
 
-const defaultProps: Hero45Props = {
+const defaultProps: AnlageHeroProps = {
   badge: "Application",
   heading: "AnlagePro helps you manage your business travel data efficiently.",
   features: [
@@ -83,7 +83,7 @@ const defaultProps: Hero45Props = {
 /** Horizontal feature row; three columns in default layout. */
 const MAX_FEATURES = 3;
 
-const Hero45 = (props: Props) => {
+const AnlageHero = (props: Props) => {
   const { badge, heading, features, images, className } = {
     ...defaultProps,
     ...props,
@@ -182,4 +182,4 @@ const Hero45 = (props: Props) => {
   );
 };
 
-export { Hero45 };
+export { AnlageHero };

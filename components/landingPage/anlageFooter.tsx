@@ -36,12 +36,12 @@ interface FooterBasicProps {
   className?: string;
 }
 
-interface Footer2Props extends FooterBasicProps {
+interface AnlageFooterProps extends FooterBasicProps {
   logoClassName?: string;
 }
-type Props = Partial<Footer2Props>;
+type Props = Partial<AnlageFooterProps>;
 
-const defaultProps: Footer2Props = {
+const defaultProps: AnlageFooterProps = {
   logo: {
     url: "https://www.anlage.pro/",
     src: "https://cdn.iconscout.com/icon/premium/png-256-thumb/white-star-icon-svg-download-png-2447242.png",
@@ -98,7 +98,7 @@ const defaultProps: Footer2Props = {
 
 const MAX_SECTIONS = 4;
 
-const Footer2 = (props: Props) => {
+const AnlageFooter = (props: Props) => {
   const { logo, description, sections, copyright, legalLinks, className } = {
     ...defaultProps,
     ...props,
@@ -160,4 +160,4 @@ const Footer2 = (props: Props) => {
   );
 };
 
-export { Footer2 };
+export { AnlageFooter };

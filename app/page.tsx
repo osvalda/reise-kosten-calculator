@@ -1,17 +1,17 @@
-import { Faq1 } from "@/components/faq1"
-import { Footer2 } from "@/components/footer2"
-import { Hero45 } from "@/components/hero45"
-import { Hero47 } from "@/components/hero47"
-import { Navbar1 } from "@/components/navbar1"
+import { AnlageFaq } from "@/components/landingPage/anlageFaq"
+import { AnlageHero } from "@/components/landingPage/anlageHero"
+import { AnlageMobileHero } from "@/components/landingPage/anlageMobileHero"
+import { AnlageNavbar } from "@/components/landingPage/anlageNavbar"
+import { AnlageFooter } from "@/components/landingPage/anlageFooter"
 
 export default function Page() {
   return (
     <div className="flex flex-col">
-      <Navbar1 />
-      <Hero45 />
-      <Hero47 />
-      <Faq1 />
-      <Footer2 className="bg-black" />
+      <AnlageNavbar />
+      <AnlageHero />
+      <AnlageMobileHero />
+      <AnlageFaq />
+      <AnlageFooter className="bg-black" />
     </div>
   )
 }

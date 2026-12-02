@@ -35,7 +35,7 @@ interface MenuItem {
   items?: MenuItem[];
 }
 
-interface Navbar1Props {
+interface AnlageNavbarProps {
   className?: string;
   logo?: {
     url: string;
@@ -57,7 +57,7 @@ interface Navbar1Props {
   };
 }
 
-const Navbar1 = ({
+const AnlageNavbar = ({
   logo = {
     url: "https://www.anlage.pro/",
     src: "https://cdn.iconscout.com/icon/premium/png-256-thumb/white-star-icon-svg-download-png-2447242.png",
@@ -141,7 +141,7 @@ const Navbar1 = ({
     signup: { title: "Sign up", url: "/signup" },
   },
   className,
-}: Navbar1Props) => {
+}: AnlageNavbarProps) => {
   return (
     <section className={cn("p-4 bg-black text-gray-300", className)}>
       <div className="container mx-auto">
@@ -303,4 +303,4 @@ const SubMenuLink = ({ item }: { item: MenuItem }) => {
   );
 };
 
-export { Navbar1 };
+export { AnlageNavbar };

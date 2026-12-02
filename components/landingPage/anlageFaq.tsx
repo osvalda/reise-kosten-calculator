@@ -13,13 +13,13 @@ interface FaqItem {
   className?: string;
 }
 
-interface Faq1Props {
+interface AnlageFaqProps {
   heading?: string;
   items?: FaqItem[];
   className?: string;
 }
 
-const Faq1 = ({
+const AnlageFaq = ({
   heading = "Frequently asked questions",
   items = [
     {
@@ -48,7 +48,7 @@ const Faq1 = ({
     },
   ],
   className,
-}: Faq1Props) => {
+}: AnlageFaqProps) => {
   return (
     <section className={cn("py-32", className)}>
       <div className="container mx-auto">
@@ -74,4 +74,4 @@ const Faq1 = ({
   );
 };
 
-export { Faq1 };
+export { AnlageFaq };

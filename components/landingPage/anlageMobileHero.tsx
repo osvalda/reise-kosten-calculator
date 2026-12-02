@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { cn } from "cn";
 
 import { Button } from "@/components/ui/button";
-interface Hero47Props {
+interface AnlageHeroProps {
   heading?: string;
   subheading?: string;
   description?: string;
@@ -23,7 +23,7 @@ interface Hero47Props {
   className?: string;
 }
 
-const Hero47 = ({
+const AnlageMobileHero = ({
   heading = "AnlagePro",
   subheading = " travel cost collector and calculator",
   description = "Conviniently collect and calculate your travel data with AnlagePro, the ultimate business travel cost management tool.",
@@ -42,7 +42,7 @@ const Hero47 = ({
     alt: "Placeholder",
   },
   className,
-}: Hero47Props) => {
+}: AnlageHeroProps) => {
   return (
     <section className={cn("bg-background py-20 lg:py-32 mx-auto", className)}>
       <div className="container flex flex-col items-center gap-10 lg:my-0 lg:flex-row">
@@ -91,4 +91,4 @@ const Hero47 = ({
   );
 };
 
-export { Hero47 };
+export { AnlageMobileHero };
