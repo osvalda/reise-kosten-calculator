@@ -1,19 +1,17 @@
-import { Button } from "@/components/ui/button"
-import Link from 'next/link';
+import { AnlageFaq } from "@/components/landingPage/anlageFaq"
+import { AnlageHero } from "@/components/landingPage/anlageHero"
+import { AnlageMobileHero } from "@/components/landingPage/anlageMobileHero"
+import { AnlageNavbar } from "@/components/landingPage/anlageNavbar"
+import { AnlageFooter } from "@/components/landingPage/anlageFooter"
 
 export default function Page() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <Link href="/dashboard">
-            <Button>Go to dashboard</Button>
-          </Link>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
+    <div className="flex flex-col">
+      <AnlageNavbar />
+      <AnlageHero />
+      <AnlageMobileHero />
+      <AnlageFaq />
+      <AnlageFooter className="bg-black" />
     </div>
   )
 }
