@@ -39,7 +39,6 @@ interface AnlageNavbarProps {
   className?: string;
   logo?: {
     url: string;
-    src: string;
     alt: string;
     title: string;
     className?: string;
@@ -60,7 +59,6 @@ interface AnlageNavbarProps {
 const AnlageNavbar = ({
   logo = {
     url: "https://www.anlage.pro/",
-    src: "",
     alt: "logo",
     title: "AnlagePro",
   },
@@ -172,7 +170,7 @@ const AnlageNavbar = ({
               </Button>
             </Link>
             <Link href="/dashboard">
-              <Button size="sm">
+              <Button variant="outline" size="sm">
                 {auth.signup.title}
               </Button>
             </Link>
@@ -184,11 +182,12 @@ const AnlageNavbar = ({
           <div className="flex items-center justify-between">
             {/* Logo */}
             <a href={logo.url} className="flex items-center gap-2">
-              <img
-                src={logo.src}
-                className="max-h-8 dark:invert"
-                alt={logo.alt}
-              />
+              <div className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground">
+                aP
+              </div>
+              <span className="text-lg font-semibold tracking-tighter">
+                {logo.title}
+              </span>
             </a>
             <Sheet>
               <SheetTrigger asChild>
@@ -200,11 +199,6 @@ const AnlageNavbar = ({
                 <SheetHeader>
                   <SheetTitle>
                     <a href={logo.url} className="flex items-center gap-2">
-                      <img
-                        src={logo.src}
-                        className="max-h-8 dark:invert"
-                        alt={logo.alt}
-                      />
                     </a>
                   </SheetTitle>
                 </SheetHeader>
@@ -217,7 +211,7 @@ const AnlageNavbar = ({
                     <Button asChild variant="outline">
                       <a href={auth.login.url}>{auth.login.title}</a>
                     </Button>
-                    <Button asChild>
+                    <Button variant="default" asChild>
                       <a href={auth.signup.url}>{auth.signup.title}</a>
                     </Button>
                   </div>

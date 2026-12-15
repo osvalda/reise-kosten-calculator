@@ -1,8 +1,9 @@
 "use client";
 
-import { Braces, Cpu, Keyboard } from "lucide-react";
+import { Table2, Cpu, LayoutGridCircles } from "lucide-react";
 import React, { ElementType, useState } from "react";
 import { cn } from "cn";
+import Image from "next/image";
 
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -32,7 +33,7 @@ interface HeroFeatureSliderProps {
 }
 
 // eslint-disable-next-line @typescript-eslint/no-empty-object-type
-interface AnlageHeroProps extends HeroFeatureSliderProps {}
+interface AnlageHeroProps extends HeroFeatureSliderProps { }
 type Props = Partial<AnlageHeroProps>;
 
 const defaultProps: AnlageHeroProps = {
@@ -43,7 +44,13 @@ const defaultProps: AnlageHeroProps = {
       title: "Statistical insights",
       description:
         "Get a comprehensive view of your travel data with detailed reports and analytics.",
-      icon: Braces,
+      icon: LayoutGridCircles,
+    },
+    {
+      title: "Convinient travel overview",
+      description:
+        "Easily view and manage your travel data with a user-friendly interface.",
+      icon: Table2,
     },
     {
       title: "Automatic trip analysis",
@@ -51,31 +58,25 @@ const defaultProps: AnlageHeroProps = {
         "Dynamically analyze your travel data and get insights.",
       icon: Cpu,
     },
-    {
-      title: "Multiple export formats",
-      description:
-        "Export your data in various formats for easy sharing and reporting.",
-      icon: Keyboard,
-    },
   ],
   images: [
     {
-      src: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-2-16x9.png",
-      srcDark: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-2-16x9-dark.png",
-      alt: "Product preview",
-      label: "Overview",
-    },
-    {
-      src: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-3-16x9.png",
+      src: "/main/dashboard_view.jpg",
       srcDark: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-3-16x9-dark.png",
-      alt: "Product detail",
-      label: "Workflow",
+      alt: "Product dashboard",
+      label: "Dashboard",
     },
     {
-      src: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-4-16x9.png",
+      src: "/main/travels_view.jpg",
       srcDark: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-4-16x9-dark.png",
-      alt: "Product context",
-      label: "Insights",
+      alt: "Travel table",
+      label: "Travels",
+    },
+    {
+      src: "/main/calculation_view.jpg",
+      srcDark: "https://cdn.shadcnblocks.com/shadcnblocks/image-set/modern/saas-hero/saas-hero-2-16x9-dark.png",
+      alt: "Creation preview",
+      label: "Calculation",
     },
   ],
 };
@@ -98,12 +99,12 @@ const AnlageHero = (props: Props) => {
       <div className="container mx-auto overflow-hidden">
         <div className="mb-20 flex flex-col items-center gap-6 text-center">
           <Badge variant="outline">{badge}</Badge>
-          <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-pretty lg:text-5xl">
+          <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-pretty lg:text-5xl p-1">
             {heading}
           </h1>
         </div>
         <div className="relative mx-auto max-w-5xl">
-          <div className="relative aspect-video max-h-[500px] w-full">
+          <div className="relative aspect-video max-h-125 w-full">
             <div className="absolute inset-0 overflow-hidden rounded-xl">
               {Array.from({ length: Math.max(featureCount, 1) }, (_, i) => {
                 const heroImage = images[Math.min(i, images.length - 1)];
@@ -120,23 +121,20 @@ const AnlageHero = (props: Props) => {
                     aria-hidden={!isActive}
                   >
                     {heroImage.srcDark ? (
-                      <>
-                        <img
-                          src={heroImage.src}
-                          alt={heroImage.alt}
-                          className="absolute inset-0 size-full rounded-xl border border-border object-cover object-top dark:hidden"
-                        />
-                        <img
-                          src={heroImage.srcDark}
-                          alt={heroImage.alt}
-                          className="absolute inset-0 hidden size-full rounded-xl border border-border object-cover object-top dark:block"
-                        />
-                      </>
-                    ) : (
-                      <img
+                      <Image
                         src={heroImage.src}
-                        alt={heroImage.alt}
-                        className="absolute inset-0 size-full rounded-xl border border-border object-cover object-top"
+                        alt="Image"
+                        width={1000}
+                        height={1000}
+                        className="absolute inset-0 size-full rounded-xl border border-border object-cover object-top dark:hidden p-1"
+                      />
+                    ) : (
+                      <Image
+                        src={heroImage.src}
+                        alt="Image"
+                        width={1000}
+                        height={1000}
+                        className="absolute inset-0 size-full rounded-xl border border-border object-cover object-top dark:brightness-[0.5]"
                       />
                     )}
                   </div>

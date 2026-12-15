@@ -52,11 +52,11 @@ const AnlageFaq = ({
   return (
     <section className={cn("py-32", className)}>
       <div className="container mx-auto">
-        <div className="mx-auto max-w-3xl">
-          <h1 className="mb-4 text-3xl font-semibold md:mb-11 md:text-5xl">
+        <div className="mx-auto max-w-5xl">
+          <h1 className="mb-4 text-3xl font-semibold md:mb-11 md:text-5xl p-2 md:p-0">
             {heading}
           </h1>
-          <Accordion type="single" collapsible>
+          <Accordion type="single" collapsible className="p-2 md:p-0">
             {items.map((item, index) => (
               <AccordionItem key={index} value={`item-${index}`}>
                 <AccordionTrigger className="font-semibold hover:no-underline">

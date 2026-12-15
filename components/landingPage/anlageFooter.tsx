@@ -10,7 +10,6 @@ interface FooterSection {
 }
 interface FooterLogo {
   url: string;
-  src: string;
   alt: string;
   title: string;
 }
@@ -32,7 +31,6 @@ type Props = Partial<AnlageFooterProps>;
 const defaultProps: AnlageFooterProps = {
   logo: {
     url: "https://www.anlage.pro/",
-    src: "https://cdn.iconscout.com/icon/premium/png-256-thumb/white-star-icon-svg-download-png-2447242.png",
     alt: "logo",
     title: "Anlage.Pro",
   },
@@ -98,7 +96,7 @@ const AnlageFooter = (props: Props) => {
     <section className={cn("pt-32", className)}>
       <div className="container mx-auto">
         <footer>
-          <div className="grid grid-cols-2 gap-8 lg:grid-cols-6">
+          <div className="grid grid-cols-2 gap-8 lg:grid-cols-6 p-2 md:p-0">
             <div className="col-span-2 mb-8 lg:mb-0">
               <div className="flex items-center lg:justify-start">
                 <a href={logo?.url} className="flex items-center lg:justify-start">
@@ -133,10 +131,10 @@ const AnlageFooter = (props: Props) => {
             ))}
           </div>
           <div className="mt-8 flex flex-col justify-between gap-4 border-t border-border pt-8 text-xs font-medium text-muted-foreground md:flex-row md:items-center">
-            <p>{copyright}</p>
+            <p className="p-2 md:p-0">{copyright}</p>
             <ul className="flex gap-4">
               {legalLinks?.map((link, linkIdx) => (
-                <li key={linkIdx} className="underline hover:text-primary">
+                <li key={linkIdx} className="underline hover:text-primary p-2 md:p-0">
                   <a href={link.href}>{link.name}</a>
                 </li>
               ))}

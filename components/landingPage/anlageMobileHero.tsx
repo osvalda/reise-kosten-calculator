@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "cn";
+import Image from "next/image";
 
 import { Button } from "@/components/ui/button";
 interface AnlageHeroProps {
@@ -38,8 +39,8 @@ const AnlageMobileHero = ({
     },
   },
   image = {
-    src: "https://cdn.shadcnblocks.com/shadcnblocks/block/placeholder-dark-7-tall.svg",
-    alt: "Placeholder",
+    src: "/main/mobile_view.jpg",
+    alt: "Mobile dashboard view",
   },
   className,
 }: AnlageHeroProps) => {
@@ -47,15 +48,15 @@ const AnlageMobileHero = ({
     <section className={cn("bg-background py-20 lg:py-32 mx-auto", className)}>
       <div className="container flex flex-col items-center gap-10 lg:my-0 lg:flex-row">
         <div className="flex flex-col gap-7 lg:w-2/3">
-          <h2 className="text-5xl font-semibold text-foreground md:text-5xl lg:text-8xl">
+          <h2 className="text-5xl font-semibold text-foreground md:text-5xl lg:text-8xl p-2 md:p-0">
             <span>{heading}</span>
             <span className="text-muted-foreground">{subheading}</span>
           </h2>
-          <p className="text-base text-muted-foreground md:text-lg lg:text-xl">
+          <p className="text-base text-muted-foreground md:text-lg lg:text-xl p-2 md:p-0">
             {description}
           </p>
-          <div className="flex flex-wrap items-start gap-5 lg:gap-7">
-            <Button asChild>
+          <div className="flex flex-wrap items-start gap-5 lg:gap-7 p-2 md:p-0">
+            <Button variant="secondary" asChild>
               <a href={buttons.primary?.url}>
                 <div className="flex items-center gap-2">
                   <ArrowUpRight className="size-4" />
@@ -72,15 +73,17 @@ const AnlageMobileHero = ({
         </div>
         <div className="relative z-10">
           <div className="absolute top-2.5 left-1/2! h-[92%]! w-[69%]! -translate-x-[52%] overflow-hidden rounded-[35px]">
-            <img
+            <Image
               src={image.src}
               alt={image.alt}
+              width={1000}
+              height={1000}
               className="size-full object-cover object-[50%_0%]"
             />
           </div>
-          <img
+          <Image
             className="relative z-10"
-            src="https://cdn.shadcnblocks.com/shadcnblocks/block/mockups/phone-2.png"
+            src="/main/phone-2.png"
             width={450}
             height={889}
             alt="iphone"
